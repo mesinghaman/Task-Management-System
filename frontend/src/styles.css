@@ -1,0 +1,38 @@
+/* src/styles.css */
+.auth-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+.auth-container input {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 8px;
+}
+.error { color: red; }
+
+.dashboard {
+  padding: 2rem;
+}
+.task-sections {
+  display: flex;
+  gap: 1rem;
+}
+.task-box {
+  flex: 1;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #fff;
+}
+.task-box.high { background: #e74c3c; }
+.task-box.medium { background: #e67e22; }
+.task-box.low { background: #27ae60; }
+.task-card {
+  background: rgba(255,255,255,0.2);
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
